@@ -68,5 +68,5 @@ __d(function(s,e,a,t,i,f,o){"use strict";i.exports="/driveth/app/assets/assets/a
 __d(function(s,e,i,t,a,c,d){"use strict";a.exports="/driveth/app/assets/assets/audio/lofi/lofi-chill.4c82dce8189f19efb9a17967021cbd52.m4a"},1041,[]);
 __d(function(a,s,d,t,i,c,e){"use strict";i.exports="/driveth/app/assets/assets/audio/lofi/snow-drift.b3fcd79bdcd061aada08a9b2a1cf1a54.m4a"},1042,[]);
 __d(function(s,a,t,d,e,i,f){"use strict";e.exports="/driveth/app/assets/assets/audio/lofi/spring-at-last.d934622bce51fa87852d1a4170d593f8.m4a"},1043,[]);
-__d(function(s,t,e,a,o,c,d){"use strict";o.exports="/driveth/app/assets/assets/fonts/NotoSansSC-Bold-subset.4f8ec1e0568cab1b41b9ed40a9c4329d.ttf"},1044,[]);
-__d(function(s,t,a,e,o,c,n){"use strict";o.exports="/driveth/app/assets/assets/fonts/NotoSansSC-Black-subset.0e5a4e1a1854e811c18ba75b7223a872.ttf"},1045,[]);
+__d(function(s,t,a,d,e,f,o){"use strict";e.exports="/driveth/app/assets/assets/fonts/NotoSansSC-Bold-subset.9535eb08fb1f3a0cd4dabafcb547fd7d.ttf"},1044,[]);
+__d(function(s,t,e,a,c,d,f){"use strict";c.exports="/driveth/app/assets/assets/fonts/NotoSansSC-Black-subset.cf7df38eb436e0dc64661db331e2b03a.ttf"},1045,[]);
