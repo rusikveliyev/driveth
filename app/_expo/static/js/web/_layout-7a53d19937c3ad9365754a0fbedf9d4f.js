@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return o}});var t=r(d[0]),n=r(d[1]),u=r(d[2]),c=r(d[3]);function o(){const o=(0,n.useApp)(t=>t.settings.lang);return(0,c.jsx)(u.TabStack,{title:(0,t.t)(o,'tabHome'),hideHeader:!0})}},760,[779,780,781,6]);
